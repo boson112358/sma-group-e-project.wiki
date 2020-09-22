@@ -8,6 +8,7 @@ References:
 * [On the Mass Assembly History of the Local Group](https://arxiv.org/pdf/1910.12865.pdf)
 * [The collision between the Milky Way and Andromeda and the fate of their Supermassive Black Holes](https://arxiv.org/pdf/1908.07278.pdf)
 * [The future Milky Way and Andromeda galaxy merger](https://arxiv.org/pdf/1906.02982.pdf)
+* [First Gaia Dynamics of the Andromeda System](https://arxiv.org/pdf/1805.04079.pdf)
 
 ### 2. Common envelope evolution of the inner Solar System
 The Sun will end its life as a red giant star, expanding to engulf Mercury, Venus and potentially even the Earth. If these planets physically survive being engulfed, do they also survive the inspiral due to the friction of the Sun's envelope? If they are able to survive, does this depend on their remaining mass?
