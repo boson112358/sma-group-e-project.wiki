@@ -1,0 +1,2 @@
+### sample of research proposal
+* [Guideline](https://www.nwo.nl/binaries/content/documents/nwo/algemeen/documentation/application/gw/promoties-in-de-geesteswetenschappen---richtlijnen/Guidelines+for+drawing+up+an+application.pdf)
